@@ -1,0 +1,15 @@
+{
+  "name": "voz-ativa",
+  "version": "2.0.0",
+  "description": "Voz Ativa · Ouvidoria Escolar — front-end e back-end separados, sem dependências externas.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "db:init": "node scripts/init-db.js",
+    "db:reset": "node scripts/init-db.js --reset",
+    "test": "node --test test/api.test.js"
+  }
+}
